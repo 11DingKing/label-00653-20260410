@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人展示页面</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-decoration">
+        <div class="circle circle-1"></div>
+        <div class="circle circle-2"></div>
+        <div class="circle circle-3"></div>
+    </div>
+    
+    <div class="container">
+        <!-- 人像区域 -->
+        <div class="avatar-section">
+            <div class="avatar-wrapper">
+                <div class="avatar-glow"></div>
+                <img src="https://i.pravatar.cc/300?img=68" alt="头像" class="avatar" onerror="this.src='https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&h=300&fit=crop&crop=faces'">
+            </div>
+        </div>
+
+        <!-- 标题区域 -->
+        <div class="title-section">
+            <h1 class="main-title">张小明</h1>
+            <p class="subtitle">高级产品经理</p>
+            <div class="title-underline"></div>
+        </div>
+
+        <!-- 个人信息卡片 -->
+        <div class="info-card">
+            <div class="info-item">
+                <div class="icon-wrapper">
+                    <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                        <polyline points="22,6 12,13 2,6"></polyline>
+                    </svg>
+                </div>
+                <span class="info-text">zhangxiaoming@example.com</span>
+            </div>
+            <div class="info-item">
+                <div class="icon-wrapper">
+                    <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                    </svg>
+                </div>
+                <span class="info-text">138-0000-0000</span>
+            </div>
+            <div class="info-item">
+                <div class="icon-wrapper">
+                    <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                        <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                </div>
+                <span class="info-text">北京市朝阳区</span>
+            </div>
+        </div>
+
+        <!-- 内容区域 -->
+        <div class="content-section">
+            <div class="section">
+                <h2 class="section-title">
+                    <span class="title-number">01</span>
+                    <span class="title-text">个人简介</span>
+                </h2>
+                <p class="paragraph">
+                    拥有8年产品管理经验，专注于互联网产品设计与用户体验优化。
+                    擅长需求分析、产品规划、团队协作，曾主导多个千万级用户产品的成功上线。
+                </p>
+                <p class="paragraph">
+                    在移动互联网、电商、社交等领域有丰富的实战经验，对产品创新和商业模式有独到见解。
+                </p>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">
+                    <span class="title-number">02</span>
+                    <span class="title-text">核心技能</span>
+                </h2>
+                <div class="skills-grid">
+                    <div class="skill-item">
+                        <div class="skill-icon-wrapper">
+                            <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polyline points="12 6 12 12 16 14"></polyline>
+                            </svg>
+                        </div>
+                        <span class="skill-name">产品规划</span>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-icon-wrapper">
+                            <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <path d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path>
+                            </svg>
+                        </div>
+                        <span class="skill-name">需求分析</span>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-icon-wrapper">
+                            <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                                <path d="M2 17l10 5 10-5"></path>
+                                <path d="M2 12l10 5 10-5"></path>
+                            </svg>
+                        </div>
+                        <span class="skill-name">用户体验</span>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-icon-wrapper">
+                            <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <line x1="18" y1="20" x2="18" y2="10"></line>
+                                <line x1="12" y1="20" x2="12" y2="4"></line>
+                                <line x1="6" y1="20" x2="6" y2="14"></line>
+                            </svg>
+                        </div>
+                        <span class="skill-name">数据分析</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">
+                    <span class="title-number">03</span>
+                    <span class="title-text">工作经历</span>
+                </h2>
+                <div class="experience-item">
+                    <div class="experience-timeline">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-line"></div>
+                    </div>
+                    <div class="experience-content">
+                        <div class="experience-header">
+                            <span class="company-name">科技有限公司</span>
+                            <span class="time-period">2020.03 - 至今</span>
+                        </div>
+                        <p class="position">高级产品经理</p>
+                        <p class="experience-desc">
+                            负责核心产品线的规划与迭代，带领5人产品团队完成多个重要项目。
+                            通过数据驱动的方式优化产品功能，提升用户留存率30%。
+                        </p>
+                    </div>
+                </div>
+
+                <div class="experience-item">
+                    <div class="experience-timeline">
+                        <div class="timeline-dot"></div>
+                    </div>
+                    <div class="experience-content">
+                        <div class="experience-header">
+                            <span class="company-name">互联网公司</span>
+                            <span class="time-period">2018.06 - 2020.02</span>
+                        </div>
+                        <p class="position">产品经理</p>
+                        <p class="experience-desc">
+                            参与产品从0到1的搭建过程，负责用户调研、需求分析、原型设计等工作。
+                            成功推动产品上线，获得10万+用户。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 底部社交链接 -->
+        <div class="social-section">
+            <a href="javascript:void(0)" class="social-link" id="wechat-link">
+                <div class="social-icon-wrapper">
+                    <svg class="social-icon wechat-icon" viewBox="0 0 24 24" fill="none">
+                        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" stroke="white" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <span class="social-label">微信</span>
+            </a>
+            <a href="mailto:zhangxiaoming@example.com" class="social-link" id="email-link">
+                <div class="social-icon-wrapper">
+                    <svg class="social-icon email-icon" viewBox="0 0 24 24" fill="none">
+                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke="white" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                        <polyline points="22,6 12,13 2,6" stroke="white" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <span class="social-label">邮箱</span>
+            </a>
+        </div>
+    </div>
+
+    <!-- 微信弹窗 -->
+    <div id="wechat-modal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <h3>微信联系方式</h3>
+            <div class="wechat-info">
+                <p class="wechat-id">微信号：<span id="wechat-id">wxid_zhangxiaoming</span></p>
+                <button class="copy-btn" id="copy-wechat-btn">复制微信号</button>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
